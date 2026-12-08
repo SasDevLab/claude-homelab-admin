@@ -188,9 +188,15 @@ The kit gives the session no permission of its own, but an administrator
 has the power of its user. What runs by itself, where secrets go, and how
 to report a problem: [SECURITY.md](SECURITY.md).
 
+## Other free tools (Italian)
+
+- [Calcolo pellet](https://calcolo-pellet.pages.dev/): how many bags of pellets a stove burns in a winter
+- [Trova Regalo](https://trova-regalo.pages.dev/): three gift ideas in one minute
+- [Spiccioli](https://spiccioli-app.pages.dev/): fake coins for tombola and family game nights
+
 ## Support
 
-The kit is free. If it saves you an evening, you can buy me a coffee on
+The kit is free. If it saves you an evening, you can support my projects on
 [Ko-fi](https://ko-fi.com/sasdevlab).
 
 ## License
